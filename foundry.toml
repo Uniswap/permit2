@@ -10,5 +10,6 @@ ffi = true
 fs_permissions = [{ access = "read-write", path = ".forge-snapshots/"}]
 
 [profile.integration]
-no_match_path = ""
+# Overrides the default exclusion. An empty value excludes every test.
+no_match_path = "test/mocks/*"
 match_path = "*/integration/*"
